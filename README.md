@@ -71,15 +71,17 @@ Hello! I'm Esmeralda, a Computer Systems Engineering graduate passionate about t
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=EsmeGonzalez1758&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" />
+<img width="48%" src="https://github-stats-extended.vercel.app/api?username=EsmeGonzalez1758&show_icons=true&theme=tokyonight&hide_border=true" />
 
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EsmeGonzalez1758&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" />
+<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=EsmeGonzalez1758&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
+
 
 ---
 
