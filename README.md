@@ -27,35 +27,37 @@ Hello! I'm Esmeralda, a Computer Systems Engineering graduate passionate about t
 ---
 
 ## 💻 Tech Stack
-
 ### 🌐 Web Development
-
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
 </p>
 
-### 📱 Mobile Development
-
+### 💻 Programming Languages
 <p>
-<img src="https://skillicons.dev/icons?i=java,androidstudio" />
+<img src="https://skillicons.dev/icons?i=python,java" />
 </p>
 
-### 🗄️ Backend & Databases
-
+### 📱 Mobile Development
 <p>
-<img src="https://skillicons.dev/icons?i=supabase,mysql" />
+  <img src="https://skillicons.dev/icons?i=androidstudio" />
+  <img src="https://img.shields.io/badge/MIT_App_Inventor-8B5CF6?style=for-the-badge&logo=android&logoColor=white" />
+</p>
+
+### 🗄️ Databases
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase" />
+</p>
+<p>
+<img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
 ### 🛠️ Tools
-
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
-
 ---
 
 ## 🚀 Featured Projects
-
 <div align="center">
 
 | Project | Description | Technologies |
