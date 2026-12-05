@@ -45,10 +45,11 @@ Hello! I'm Esmeralda, a Computer Systems Engineering graduate passionate about t
 
 ### 🗄️ Databases
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase" />
 </p>
+
 <p>
-<img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
 ### 🛠️ Tools
@@ -74,9 +75,9 @@ Hello! I'm Esmeralda, a Computer Systems Engineering graduate passionate about t
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=EsmeGonzalez1758&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=EsmeGonzalez1758&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EsmeGonzalez1758&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EsmeGonzalez1758&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" />
 
 </div>
 
